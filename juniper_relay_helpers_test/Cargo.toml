@@ -4,7 +4,7 @@ version = "0.1.6"
 edition = "2024"
 
 [dependencies]
-googletest = "0.14"
+googletest = "0.14.4"
 juniper_relay_helpers = { path = "../juniper_relay_helpers" }
 juniper = { workspace = true, features = ["schema-language", "uuid"] }
 uuid = { workspace = true, features = ["v4"] }
@@ -12,7 +12,7 @@ uuid = { workspace = true, features = ["v4"] }
 # Test server deps:
 tokio = {  version = "1", features = ["full"] }
 axum = "0.8"
-juniper_axum = "0.3"
+juniper_axum = "0.4.0"
 axum-test = "21"
 tracing = { version = "0.1", features = ["log"] }
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
