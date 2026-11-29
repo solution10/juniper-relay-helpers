@@ -930,7 +930,7 @@ dependencies = [
 
 [[package]]
 name = "juniper_relay_helpers"
-version = "0.7.0"
+version = "0.7.1"
 dependencies = [
  "base64",
  "juniper",
@@ -940,7 +940,7 @@ dependencies = [
 
 [[package]]
 name = "juniper_relay_helpers_codegen"
-version = "0.7.0"
+version = "0.7.1"
 dependencies = [
  "proc-macro2",
  "quote",
