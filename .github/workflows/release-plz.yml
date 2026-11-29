@@ -13,6 +13,13 @@ jobs:
     permissions:
       contents: write
     steps:
+      - &token
+        name: Generate GitHub token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.RELEASE_PLZ_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_PLZ_APP_PRIVATE_KEY }}
       - &checkout
         name: Checkout repository
         uses: actions/checkout@v6
@@ -41,6 +48,7 @@ jobs:
       group: release-plz-${{ github.ref }}
       cancel-in-progress: false
     steps:
+      - *token
       - *checkout
       - *install-rust
       - name: Run release-plz
