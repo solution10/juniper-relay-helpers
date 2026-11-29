@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.1](https://github.com/solution10/juniper-relay-helpers/compare/juniper_relay_helpers_codegen-v0.7.0...juniper_relay_helpers_codegen-v0.7.1) - 2026-11-29
+
+### Other
+
+- release ([#43](https://github.com/solution10/juniper-relay-helpers/pull/43))
+
 ## [0.7.0](https://github.com/solution10/juniper-relay-helpers/compare/juniper_relay_helpers_codegen-v0.6.0...juniper_relay_helpers_codegen-v0.7.0) - 2026-06-30
 
 ### Added
