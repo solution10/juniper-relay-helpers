@@ -22,7 +22,7 @@ scalar StringCursor
   [1]: https://graphql-scalars.dev/docs/scalars/uuid
   [2]: https://docs.rs/uuid/*/uuid/struct.Uuid.html
 """
-scalar UUID
+scalar UUID @specifiedBy(url: "https://graphql-scalars.dev/docs/scalars/uuid")
 
 "GraphQL type for a character."
 type Character {
